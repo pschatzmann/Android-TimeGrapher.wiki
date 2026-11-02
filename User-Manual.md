@@ -1,5 +1,3 @@
-# User Manual
-
 ## Quick start
 
 1. Put the phone's microphone (bottom edge) against the case back or movement, or next to a clock, in a quiet room.
