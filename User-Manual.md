@@ -11,7 +11,7 @@
 <tr>
 <td width="560">
 
-<img src="images/live.png?v=2" alt="Live" width="540">
+<img src="images/live-tab.png" alt="Live" width="540">
 
 </td>
 <td valign="top">
