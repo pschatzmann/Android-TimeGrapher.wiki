@@ -1,4 +1,4 @@
-# TimeGrapher
+# Time Grapher
 
 Android app that measures mechanical clocks and watches through the phone microphone.
 
