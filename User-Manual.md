@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td>
+<td width="560">
 
 <img src="images/live.png" alt="Live" width="540">
 
@@ -36,7 +36,7 @@ Colours: rate green below 15 s/day; beat error green below 0.4 ms, amber below 1
 
 <table>
 <tr>
-<td>
+<td width="560">
 
 <img src="images/trends.png" alt="Trends" width="540">
 
@@ -54,7 +54,7 @@ Each chart shows min, average and max. **Reset session** clears the history.
 
 <table>
 <tr>
-<td>
+<td width="560">
 
 <img src="images/settings.png" alt="Settings" width="540">
 
