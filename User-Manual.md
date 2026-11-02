@@ -13,7 +13,7 @@
 <tr>
 <td width="560">
 
-<img src="images/live.png" alt="Live" width="540">
+<img src="images/live.png?v=2" alt="Live" width="540">
 
 </td>
 <td valign="top">
@@ -36,7 +36,7 @@ Colours: rate green below 15 s/day; beat error green below 0.4 ms, amber below 1
 Scroll down for the Volume and Timegrapher charts. A steady watch gives two clean vertical lines, tick on the left and
 tock on the right:
 
-<img src="images/live-chart.png" alt="Volume and Timegrapher charts" width="540">
+<img src="images/live-chart.png?v=2" alt="Volume and Timegrapher charts" width="540">
 
 ## Trends
 
@@ -44,7 +44,7 @@ tock on the right:
 <tr>
 <td width="560">
 
-<img src="images/trends.png" alt="Trends" width="540">
+<img src="images/trends.png?v=2" alt="Trends" width="540">
 
 </td>
 <td valign="top">
@@ -62,7 +62,7 @@ Each chart shows min, average and max. **Reset session** clears the history.
 <tr>
 <td width="560">
 
-<img src="images/settings.png" alt="Settings" width="540">
+<img src="images/settings.png?v=2" alt="Settings" width="540">
 
 </td>
 <td valign="top">
@@ -86,7 +86,7 @@ The sun / moon icon in the top bar switches the theme.
 
 Scroll down for the gain controls with the live volume chart:
 
-<img src="images/settings-gain.png" alt="Gain controls" width="540">
+<img src="images/settings-gain.png?v=2" alt="Gain controls" width="540">
 
 </td>
 </tr>
