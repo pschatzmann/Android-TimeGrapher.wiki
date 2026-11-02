@@ -9,7 +9,9 @@
 
 ## Live
 
-<img src="images/live.png" alt="Live" width="270">
+<table>
+<tr>
+<td valign="top">
 
 - **Start / Stop** and the input level bar.
 - **Tiles:** Rate (s/day, + gains, - loses), Beat error (ms), Amplitude (deg), Beat rate (nominal and measured bph),
@@ -21,16 +23,38 @@
 
 Colours: rate green below 15 s/day; beat error green below 0.4 ms, amber below 1.0 ms, red above.
 
+</td>
+<td>
+
+<img src="images/live.png" alt="Live" width="270">
+
+</td>
+</tr>
+</table>
+
 ## Trends
 
-<img src="images/trends.png" alt="Trends" width="270">
+<table>
+<tr>
+<td valign="top">
 
 Rate, beat error and amplitude over time, one point per second. Choose 1 min, 5 min, 30 min or Session.
 Each chart shows min, average and max. **Reset session** clears the history.
 
+</td>
+<td>
+
+<img src="images/trends.png" alt="Trends" width="270">
+
+</td>
+</tr>
+</table>
+
 ## Settings
 
-<img src="images/settings.png" alt="Settings" width="270">
+<table>
+<tr>
+<td valign="top">
 
 | Setting | Use |
 | --- | --- |
@@ -43,6 +67,15 @@ Each chart shows min, average and max. **Reset session** clears the history.
 | Keep screen on | Prevents the display from sleeping |
 
 The sun / moon icon in the top bar switches the theme.
+
+</td>
+<td>
+
+<img src="images/settings.png" alt="Settings" width="270">
+
+</td>
+</tr>
+</table>
 
 ## Calibration
 
